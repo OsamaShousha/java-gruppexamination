@@ -15,6 +15,7 @@ public class Menu {
             System.out.println("\n=== Djurhem Meny (" + (isStaff ? "Personal" : "Gäst") + ") ===");
             System.out.println("1. Visa alla djur");
             System.out.println("2. Sök djur efter namn");
+            System.out.println("7. Fritextsökning");
 
             if (isStaff) {
                 System.out.println("3. Lägg till djur");
@@ -67,6 +68,11 @@ public class Menu {
                     } else {
                         System.out.println("Ogiltigt val.");
                     }
+                    break;
+                case "7":
+                    System.out.print("Ange sökord: ");
+                    String freeText = scanner.nextLine().trim();
+                    Search.searchByText(animals, freeText);
                     break;
                 case "0":
                     running = false;
