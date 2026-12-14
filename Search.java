@@ -8,6 +8,11 @@ public class Search {
 
         System.out.println("Search: " + searchWord);
 
+        if (searchWord == null || searchWord.trim().isEmpty()) {
+            System.out.println("Enter a search word.");
+            return;
+        }
+
         int count = 0;
 
         for (Animal animal : animals) {
@@ -26,12 +31,12 @@ public class Search {
 
         System.out.println("Search: " + searchWord);
 
-        searchWord = searchWord.toLowerCase().trim();
-
-        if (searchWord.isEmpty()) {
+        if (searchWord == null || searchWord.trim().isEmpty()) {
             System.out.println("Enter a search word.");
             return;
         }
+
+        searchWord = searchWord.toLowerCase().trim();
 
         int count = 0;
 
