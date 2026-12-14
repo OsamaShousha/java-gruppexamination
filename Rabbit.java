@@ -2,25 +2,30 @@ package grupp8djurhem;
 
 public class Rabbit extends Animal {
 
-    private String color;
+    private String color = "Okänd";
 
-    //Zero parametet constractor
     public Rabbit() {
 
     }
 
-    // thre parametet constractor
     public Rabbit(String name, int age, String color) {
         super(name, age);
-        this.color = color;
+        setColor(color);
     }
 
-    public String getColor(){
+    public String getColor() {
         return color;
     }
 
-    public void setColor(String color){
-        this.color = color;
+    public void setColor(String color) {
+        if (color != null && !color.trim().isEmpty()) {
+            this.color = color.trim();
+        }
+    }
+
+    @Override
+    public String say() {
+        return "Pip!";
     }
 
     @Override

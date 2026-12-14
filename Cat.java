@@ -2,28 +2,30 @@ package grupp8djurhem;
 
 public class Cat extends Animal {
 
-    private String breed;
+    private String breed = "Okänd";
 
-    //Zero parametet constractor
     public Cat() {
 
     }
 
-    // thre parametet constractor
     public Cat(String name, int age, String breed) {
-     super(name, age);
-        this.breed = breed;
+        super(name, age);
+        setBreed(breed);
     }
-
 
     public String getBreed() {
         return breed;
     }
 
     public void setBreed(String breed) {
-        if (breed != null && !breed.equals("")) {
-            this.breed = breed;
+        if (breed != null && !breed.trim().isEmpty()) {
+            this.breed = breed.trim();
         }
+    }
+
+    @Override
+    public String say() {
+        return "Mjau!";
     }
 
     @Override
