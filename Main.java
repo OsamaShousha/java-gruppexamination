@@ -9,7 +9,7 @@ public class Main {
         animals.add(new Dog("Janne", 4));
         animals.add(new Cat("Misse", 2, "Bondkatt"));
         animals.add(new Rabbit("Skutt", 1, "Vit"));
-
+        animals.add(new Dog("Felix", 4));
         Menu.start(animals);
     }
     public static void addAnimal(List<Animal> animals, Animal animal) {
