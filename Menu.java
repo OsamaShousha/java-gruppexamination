@@ -26,6 +26,7 @@ public class Menu {
                 System.out.println("3. Logga in som personal");
             }
 
+            System.out.println("8. Visa statistik");
             System.out.println("0. Avsluta");
             System.out.print("Välj ett alternativ: ");
 
@@ -73,6 +74,9 @@ public class Menu {
                     System.out.print("Ange sökord: ");
                     String freeText = scanner.nextLine().trim();
                     Search.searchByText(animals, freeText);
+                    break;
+                case "8":
+                    AnimalStatistics.printStatistics(animals);
                     break;
                 case "0":
                     running = false;
