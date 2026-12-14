@@ -6,7 +6,7 @@ import java.util.List;
 public class Main {
     public static void main(String[] arg) {
         List<Animal> animals = new ArrayList<>();
-        animals.add(new Dog("Rex", 4));
+        animals.add(new Dog("Janne", 4));
         animals.add(new Cat("Misse", 2, "Bondkatt"));
         animals.add(new Rabbit("Skutt", 1, "Vit"));
 
@@ -21,7 +21,7 @@ public class Main {
 
     public static void updateAnimal(List<Animal> animals, int index, String newName, int newAge, String extra) {
         if (index < 0 || index >= animals.size()) {
-            System.out.println("Finns inget djur på plats " + index);
+            System.out.println("Finns inget djur på plats " + index + " (giltigt intervall: 0-" + (animals.size() - 1) + ").");
             return;
         }
 
