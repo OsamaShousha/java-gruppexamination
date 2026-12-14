@@ -20,6 +20,8 @@ public class Cat extends Animal {
     public void setBreed(String breed) {
         if (breed != null && !breed.trim().isEmpty()) {
             this.breed = breed.trim();
+        } else {
+            System.out.println("Ogiltig ras. Behåller värdet: " + this.breed);
         }
     }
 

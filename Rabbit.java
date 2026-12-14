@@ -20,6 +20,8 @@ public class Rabbit extends Animal {
     public void setColor(String color) {
         if (color != null && !color.trim().isEmpty()) {
             this.color = color.trim();
+        } else {
+            System.out.println("Ogiltig färg. Behåller värdet: " + this.color);
         }
     }
 
